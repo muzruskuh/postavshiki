@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Анализ поставщиков</title>
+<meta name="description" content="Еженедельный анализ закупочных цен, поставщиков и розницы по цехам и товарным группам">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="#/">
+      <span class="brand__mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V5a1 1 0 0 1 1-1h10l3 3v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z"/><path d="M9 12h6M9 16h4"/></svg>
+      </span>
+      <span class="brand__text">Анализ поставщиков</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#/" data-nav="home">Главная</a>
+      <a href="#/products" data-nav="products">По товарам</a>
+      <a href="#/analysis" data-nav="analysis">Общий анализ</a>
+    </nav>
+    <span class="weekchip" id="weekChip"></span>
+  </div>
+</header>
+
+<main id="app" class="wrap"></main>
+
+<footer class="foot" id="foot">
+  <p>Оптовые закупки, цены и поставщики — из реальных УПД, счетов-фактур и счетов поставщиков (октябрь–декабрь 2026); цены закупок указаны с НДС. Розничные закупки — из электронных чеков и ручных записей. Часть вложенных файлов — фото, стоимость — по сумме документа.</p>
+  <p>Мониторинг цен в рознице — реальные цены Яндекс Лавки (lavka.yandex.ru) на 26.12.2026, Москва. Сети ВкусВилл, Пятёрочка, Перекрёсток и Лента не отдают цены с этого IP (антибот), поэтому мониторинг по ним не ведётся.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="images.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
